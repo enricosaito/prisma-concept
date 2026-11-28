@@ -17,13 +17,25 @@ import { cn } from "@/lib/utils"
  *
  * `flip` vira a onda de cabeça para baixo, para pendurá-la embaixo de um bloco
  * azul em vez de pousá-la em cima de um — é como a barra termina.
+ *
+ * `deep` pinta a onda no azul mais fundo do `dark`, sem o marinho, para
+ * terminar um bloco nesse azul — o masthead da home.
  */
-function SeaEdge({ flip, className }: { flip?: boolean; className?: string }) {
+function SeaEdge({
+  flip,
+  deep,
+  className,
+}: {
+  flip?: boolean
+  deep?: boolean
+  className?: string
+}) {
   return (
     <div
       aria-hidden
       className={cn(
-        "dark navy sea-edge -mb-px h-4 bg-background sm:h-6",
+        "dark sea-edge -mb-px h-4 bg-background sm:h-6",
+        !deep && "navy",
         flip && "-scale-y-100",
         className
       )}

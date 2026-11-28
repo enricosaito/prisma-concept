@@ -30,12 +30,13 @@ const LINK =
  * Aqui ele rola com a página, e a barra compacta só aparece quando ele sai de
  * vista (ver site-header.tsx).
  *
- * No azul da barra, nos dois temas, e termina na mesma onda que pende dela.
+ * No azul mais fundo, o mesmo das Publicações logo abaixo no tema escuro,
+ * nos dois temas; termina em onda, no mesmo azul.
  */
 function HomeMasthead({ latest }: { latest?: LetterMeta }) {
   return (
     <div id={MASTHEAD_ID} className="relative">
-      <div className="dark navy bg-background text-foreground">
+      <div className="dark bg-background text-foreground">
         {/* A faixa de serviço: a carta mais recente à esquerda, a pena no
             meio, a assinatura à direita. Sem a data de hoje, como no jornal: a
             página é gerada no build, e a data envelheceria até o próximo.
@@ -130,7 +131,7 @@ function HomeMasthead({ latest }: { latest?: LetterMeta }) {
           </nav>
         </div>
       </div>
-      <SeaEdge flip className="absolute inset-x-0 top-full -mt-px" />
+      <SeaEdge flip deep className="absolute inset-x-0 top-full -mt-px" />
     </div>
   )
 }
