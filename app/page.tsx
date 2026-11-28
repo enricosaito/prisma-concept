@@ -77,8 +77,9 @@ export default function Page() {
 
           Três faixas: um lema, o Por quê? no azul mais fundo, e o
           lema da publicação com o navio e o convite, perto do rodapé — a gravura
-          enfrentando o mar que o lema nomeia. As linhas da gravura já estão
-          cheias desde a onda (`--sea-mask: none`) e seguem assim pelo rodapé.
+          enfrentando o mar que o lema nomeia. As linhas da gravura só no
+          último, que segue com elas cheias (`--sea-mask: none`) pelo rodapé:
+          as faixas de cima ficam lisas.
 
           `relative z-10` na última faixa porque o rodapé logo abaixo é
           posicionado (por causa da textura) e, vindo depois, pintava por cima
@@ -97,7 +98,7 @@ export default function Page() {
           para o salto parar com ela à vista e não cortar o mar no topo. */}
       <section
         id="sobre"
-        className="dark navy sea-texture z-10 scroll-mt-4 bg-background pt-12 pb-20 text-foreground [--sea-mask:none] sm:scroll-mt-6 sm:pt-20 sm:pb-28"
+        className="dark navy relative z-10 scroll-mt-4 bg-background pt-12 pb-20 text-foreground sm:scroll-mt-6 sm:pt-20 sm:pb-28"
       >
         <Lema
           frase="Resgate a infinita beleza escondida em sua vida"
